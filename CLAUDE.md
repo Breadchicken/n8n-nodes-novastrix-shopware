@@ -6,7 +6,9 @@ Project instructions for AI coding assistants. Generic n8n community node guidan
 
 ## Project
 
-`n8n-nodes-novastrix-shopware` is an n8n community node package for the **Shopware 6 Admin API**, published on npm and intended for n8n verification (n8n Cloud). Author: Novastrix.
+`n8n-nodes-novastrix-shopware` is an n8n community node package for the **Shopware 6 Admin API**, published on npm. Author: Novastrix.
+
+n8n verification was declined on 2026-12-03: `@solution25/n8n-nodes-shopware` is already verified, and n8n allows only one verified node per service ("The node MUST not be an existing node"). The package is distributed as an unverified community node for self-hosted n8n. An appeal (broader scope, Novastrix plugin support, offer to rename) was sent; keep the verification rules below in case of a resubmission.
 
 Goal: be the most complete Shopware node for n8n. Existing packages (`@solution25/n8n-nodes-shopware`, `@c0d3bl1ck/n8n-nodes-shopware`) are either narrow (4 resources, raw IDs, no search) or a raw OpenAPI dump (every ID typed by hand, a new token per request). Our differentiators:
 
