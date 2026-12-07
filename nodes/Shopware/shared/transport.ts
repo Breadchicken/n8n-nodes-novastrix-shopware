@@ -18,10 +18,7 @@ import { normalizeShopUrl } from './url';
 export const CREDENTIAL_NAME = 'shopwareAdminApi';
 
 type ShopwareContext =
-	| IExecuteFunctions
-	| ILoadOptionsFunctions
-	| IHookFunctions
-	| IWebhookFunctions;
+	IExecuteFunctions | ILoadOptionsFunctions | IHookFunctions | IWebhookFunctions;
 
 export interface ShopwareRequestOptions {
 	body?: IDataObject | IDataObject[];
